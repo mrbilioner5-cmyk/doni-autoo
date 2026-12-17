@@ -1,0 +1,6 @@
+.footer { padding: 35px max(5%, 16px); background: #181818; border-top: 1px solid #333; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; }
+.footer h2 { color: orange; margin: 0 0 12px; }
+.footer p { color: #aaa; margin: 8px 0; }
+.footer a:not([class]) { color: #ffb84a; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.bottom { border-top: 1px solid #333; padding-top: 20px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; width: 100%; color: #aaa; font-size: 13px; }

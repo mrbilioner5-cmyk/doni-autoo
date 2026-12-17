@@ -1,0 +1,9 @@
+.section { padding: 48px max(5%, 16px); max-width: 1500px; margin: auto; }
+.section h2 { margin: 0 0 24px; font-size: clamp(27px,4vw,38px); }
+.filters { display: flex; gap: 12px; max-width: 780px; }
+.filters input, .filters select { background: #202020; color: white; padding: 13px; font: inherit; border-radius: 7px; border: 1px solid #4c4c4c; }
+.filters input { flex: 1; min-width: 0; }
+.result { color: #aaa; font-size: 14px; margin: 17px 0 24px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 22px; }
+.empty { background: #222; border-radius: 10px; text-align: center; padding: 28px; }
+@media (max-width: 520px) { .filters { flex-direction: column; } }

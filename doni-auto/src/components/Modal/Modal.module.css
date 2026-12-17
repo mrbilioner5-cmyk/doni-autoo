@@ -1,0 +1,5 @@
+.modal { width: min(620px, 94vw); max-height: 90vh; overflow: auto; margin: auto; background: #222; color: white; border: 1px solid #555; border-radius: 16px; padding: 28px; }
+.modal::backdrop { background: #000b; }
+.title { color: orange; margin: 0 28px 20px 0; }
+.close { position: absolute; top: 9px; right: 12px; font-size: 30px; padding: 4px 10px; border: 0; color: white; background: transparent; cursor: pointer; border-radius: 6px; }
+.close:hover { background: #444; }

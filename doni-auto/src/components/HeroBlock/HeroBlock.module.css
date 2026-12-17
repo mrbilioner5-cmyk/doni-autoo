@@ -1,0 +1,4 @@
+.hero { min-height: 440px; background-color: #242424; background-position: center; background-size: cover; display: flex; align-items: center; padding: 60px max(7%, 20px); }
+.content { max-width: 680px; }
+.content h1 { font-size: clamp(36px, 5vw, 66px); line-height: 1.08; letter-spacing: -2px; margin: 0 0 22px; }
+.content p { color: #ddd; font-size: 19px; margin: 0 0 30px; line-height: 1.5; }

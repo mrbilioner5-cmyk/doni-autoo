@@ -1,0 +1,5 @@
+.form { display: grid; gap: 14px; }
+.form label { display: grid; gap: 7px; }
+.form input { padding: 12px; border: 1px solid #666; border-radius: 6px; background: #111; color: white; font: inherit; min-width: 0; }
+.hint { font-size: 13px; color: #bbb; margin: 0; }
+.error { color: #ffb46b; margin: 0; }
